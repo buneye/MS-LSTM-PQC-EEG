@@ -1,5 +1,4 @@
 # Quantum model and additional analysis environment (Python 3.12)
-# Classical reruns use a separate TensorFlow 2.21.0 environment.
 tensorflow==2.18.1
 tf-keras==2.18.0
 tensorflow-quantum==0.7.6
